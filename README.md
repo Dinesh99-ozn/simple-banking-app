@@ -19,3 +19,20 @@ A console-based Java application that simulates basic banking operations using o
 4. Compile the Java program:
    ```bash
    javac BankingApp.java
+
+
+## Project Structure
+
+```text
+BankingApp.java   Main console application (account, deposit, withdraw, balance)
+```
+
+## Screenshots
+
+> 📸 Console screenshot coming soon.
+
+<!-- Add a screenshot here, for example: ![Console menu](docs/screenshots/console.png) -->
+
+## Author
+
+Dinesh Prasad Bhattarai — https://github.com/Dinesh99-ozn
